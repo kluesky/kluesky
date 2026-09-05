@@ -103,10 +103,6 @@ Everything here is something I actually run.
 
 <br />
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kluesky&bg_color=0d0d1a&color=a78bfa&line=7c5cfc&point=a78bfa&area=true&area_color=7c5cfc&hide_border=true&radius=8" />
-</p>
-
 <br />
 
 <p align="center">
