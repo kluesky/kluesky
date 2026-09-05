@@ -124,9 +124,5 @@ Everything here is something I actually run.
 <br />
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07071000,50:1a0a3e,100:07071000&height=130&section=footer&animation=fadeIn" />
-</p>
-
-<p align="center">
   <sub>kluesky &nbsp;·&nbsp; <a href="https://github.com/kluesky">github.com/kluesky</a></sub>
 </p>
