@@ -98,20 +98,6 @@ Everything here is something I actually run.
 <br />
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kluesky&theme=discord&no-frame=true&no-bg=true&margin-w=6&column=6" />
-</p>
-
-<br />
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kluesky&show_icons=true&hide_border=true&title_color=a78bfa&icon_color=7c5cfc&text_color=8a8aaa&bg_color=0d0d1a&ring_color=7c5cfc&border_radius=12" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kluesky&layout=compact&hide_border=true&title_color=a78bfa&text_color=8a8aaa&bg_color=0d0d1a&border_radius=12" />
-</p>
-
-<br />
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=kluesky&theme=transparent&hide_border=true&ring=7c5cfc&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=8a8aaa&currStreakNum=ffffff&sideNums=ffffff&dates=5a5a8a" />
 </p>
 
@@ -119,6 +105,16 @@ Everything here is something I actually run.
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=kluesky&bg_color=0d0d1a&color=a78bfa&line=7c5cfc&point=a78bfa&area=true&area_color=7c5cfc&hide_border=true&radius=8" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kluesky&style=for-the-badge&color=7c5cfc&labelColor=0d0d1a&label=PROFILE+VIEWS" />
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/kluesky?style=for-the-badge&color=a78bfa&labelColor=0d0d1a&label=FOLLOWERS&logo=github&logoColor=white" />
+  &nbsp;
+  <img src="https://img.shields.io/github/stars/kluesky?style=for-the-badge&color=7c5cfc&labelColor=0d0d1a&label=STARS&logo=github&logoColor=white" />
 </p>
 
 <br />
