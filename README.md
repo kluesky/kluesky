@@ -1,124 +1,94 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070710,50:1a0a3e,100:070710&height=200&section=header&text=Kyluesky&fontSize=68&fontColor=a78bfa&fontAlignY=42&desc=Bot%20Developer%20%C2%B7%20Rhythm%20Modder%20%C2%B7%20AI%20Prompter&descAlignY=62&descSize=13&descColor=5a5a8a&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:070710,50:4c1d95,100:070710&height=240&section=header&text=Kyluesky&fontSize=72&fontColor=c4b5fd&stroke=7c5cfc&strokeWidth=1&desc=Bot%20Developer%20%C2%B7%20Rhythm%20Modder%20%C2%B7%20AI%20Prompter&descAlignY=72&descSize=15&animation=fadeIn" />
 </p>
-
-<br />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0d0d1a" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d0d1a" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/WhatsApp-25d366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d0d1a" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Discord-7c5cfc?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d0d1a" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Telegram-26a5e4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d0d1a" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=%3E+Building+bots+that+actually+run._;%3E+Automating+what+I+won't+do+twice._;%3E+Modding+rhythm+games+in+the+gaps._" alt="typing" />
 </p>
-
-<br />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&size=13&duration=3000&pause=1000&color=7C5CFC&center=true&vCenter=true&width=440&lines=Building+bots+that+actually+run.;Automating+things+I%27m+too+lazy+to+do+twice.;Modding+rhythm+games+in+the+gaps." />
+  <img src="https://skillicons.dev/icons?i=nodejs,js,discord,bots,github,vscode&theme=dark" alt="stack" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/WhatsApp-0d0d1a?style=for-the-badge&logo=whatsapp&logoColor=25d366" />
+  <img src="https://img.shields.io/badge/Discord-0d0d1a?style=for-the-badge&logo=discord&logoColor=7c5cfc" />
+  <img src="https://img.shields.io/badge/Telegram-0d0d1a?style=for-the-badge&logo=telegram&logoColor=26a5e4" />
 </p>
-
-<br />
 
 ---
 
-<br />
+## ◈ whoami
 
-I build bots, automate things I'm too lazy to do twice, and mod rhythm games in my spare time. Most of my work lives between messaging platforms and music — WhatsApp bots, Discord and Telegram automation, and a community space for rhythm game mod APKs.
-
-Everything here is something I actually run.
-
-<br />
+```js
+const kyluesky = {
+  role:  ["Bot Developer", "Rhythm Modder", "AI Prompter"],
+  lives: "between messaging platforms and music",
+  rule:  "Everything here is something I actually run.",
+};
+```
 
 ---
 
-<br />
+## ◈ What I'm Building
 
-## ◈ &nbsp;What I'm Building
+### ◆ Antigravity OS `flagship` `always running`
 
-<br />
+Personal WhatsApp bot with a dual-AI core. Plugin-based.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1a0a3e','primaryTextColor':'#e9d5ff','primaryBorderColor':'#7c5cfc','lineColor':'#a78bfa'}}}%%
+flowchart LR
+    A([WhatsApp]) --> B{Antigravity OS}
+    B -->|casual chat| C[Gemini]
+    B -->|technical tasks| D[Claude]
+    B --> E[Plugins]
+    E --> F[Music analysis]
+    E --> G[TikTok / IG downloads]
+    E --> H[Anime schedule]
+    E --> I[Stickers]
+    E --> J[View Once bypass]
+```
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>◆ &nbsp;Antigravity OS</h3>
-      <p>Personal WhatsApp bot with a dual-AI core — Gemini for casual chat, Claude for technical tasks. Handles music analysis, TikTok/IG downloads, daily anime schedules, sticker creation, and View Once bypass. Plugin-based. Always running.</p>
-      <br/>
-      <p>
-        <img src="https://img.shields.io/badge/whatsapp--web.js-25d366?style=flat-square&labelColor=0d0d1a&logo=whatsapp&logoColor=25d366" />
-        <img src="https://img.shields.io/badge/Gemini_API-4285f4?style=flat-square&labelColor=0d0d1a" />
-        <img src="https://img.shields.io/badge/Claude_API-7c5cfc?style=flat-square&labelColor=0d0d1a" />
-      </p>
+    <td width="33%" valign="top">
+      <h3>◆ Rhythm Hub</h3>
+      <p>Community web platform for rhythm game mod APKs: PJSK, BanG Dream!, and more. Built for people who actually play.</p>
+      <img src="https://img.shields.io/badge/PJSK-a78bfa?style=flat-square" />
+      <img src="https://img.shields.io/badge/BanG_Dream!-e91e8c?style=flat-square" />
     </td>
-    <td width="50%" valign="top">
-      <h3>◆ &nbsp;Rhythm Hub</h3>
-      <p>Community web platform for rhythm game mod APKs. Focused on PJSK, BanG Dream!, and other titles. Built for people who actually play these games.</p>
-      <br/>
-      <p>
-        <img src="https://img.shields.io/badge/PJSK-a78bfa?style=flat-square&labelColor=0d0d1a" />
-        <img src="https://img.shields.io/badge/BanG_Dream!-e91e8c?style=flat-square&labelColor=0d0d1a" />
-        <img src="https://img.shields.io/badge/Web-7c5cfc?style=flat-square&labelColor=0d0d1a" />
-      </p>
+    <td width="33%" valign="top">
+      <h3>◆ Discord Bot</h3>
+      <p>Server automation and community tooling. Stays out of the way and just works.</p>
+      <img src="https://img.shields.io/badge/discord.js-7c5cfc?style=flat-square&logo=discord&logoColor=white" />
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◆ &nbsp;Discord Bot</h3>
-      <p>Custom bot for server automation and community tooling. Built to stay out of the way and just work.</p>
-      <br/>
-      <p>
-        <img src="https://img.shields.io/badge/discord.js-7c5cfc?style=flat-square&labelColor=0d0d1a&logo=discord&logoColor=7c5cfc" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&labelColor=0d0d1a&logo=nodedotjs" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◆ &nbsp;Telegram Bot</h3>
-      <p>Lightweight automation for personal productivity. One command, one clean result — no noise.</p>
-      <br/>
-      <p>
-        <img src="https://img.shields.io/badge/Telegram_API-26a5e4?style=flat-square&labelColor=0d0d1a&logo=telegram&logoColor=26a5e4" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&labelColor=0d0d1a&logo=nodedotjs" />
-      </p>
+    <td width="33%" valign="top">
+      <h3>◆ Telegram Bot</h3>
+      <p>Lightweight personal productivity. One command, one clean result, no noise.</p>
+      <img src="https://img.shields.io/badge/Telegram_API-26a5e4?style=flat-square&logo=telegram&logoColor=white" />
     </td>
   </tr>
 </table>
 
-<br />
-
 ---
 
-<br />
-
-## ◈ &nbsp;Stats
-
-<br />
+## ◈ Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=kluesky&theme=transparent&hide_border=true&ring=7c5cfc&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=8a8aaa&currStreakNum=ffffff&sideNums=ffffff&dates=5a5a8a" />
+  <img src="https://streak-stats.demolab.com?user=kluesky&background=0d0d1a&hide_border=true&ring=7c5cfc&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=8a8aaa&currStreakNum=ffffff&sideNums=ffffff&dates=5a5a8a" alt="streak" />
 </p>
-
-<br />
-
-<br />
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kluesky&style=for-the-badge&color=7c5cfc&labelColor=0d0d1a&label=PROFILE+VIEWS" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/kluesky?style=for-the-badge&color=a78bfa&labelColor=0d0d1a&label=FOLLOWERS&logo=github&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/github/stars/kluesky?style=for-the-badge&color=7c5cfc&labelColor=0d0d1a&label=STARS&logo=github&logoColor=white" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kluesky&bg_color=0d0d1a&color=a78bfa&line=7c5cfc&point=ffffff&area=true&hide_border=true" alt="activity" />
 </p>
-
-<br />
-
----
-
-<br />
 
 <p align="center">
-  <sub>kluesky &nbsp;·&nbsp; <a href="https://github.com/kluesky">github.com/kluesky</a></sub>
+  <img src="https://komarev.com/ghpvc/?username=kluesky&style=for-the-badge&color=7c5cfc&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/kluesky?style=for-the-badge&color=a78bfa&labelColor=0d0d1a&logo=github" />
+  <img src="https://img.shields.io/github/stars/kluesky?style=for-the-badge&color=7c5cfc&labelColor=0d0d1a&logo=github" />
 </p>
+
+<p align="center">
+  <a href="https://github.com/kluesky">github.com/kluesky</a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070710,50:4c1d95,100:070710&height=120&section=footer" />
